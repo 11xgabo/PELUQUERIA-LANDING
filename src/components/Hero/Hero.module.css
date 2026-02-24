@@ -1,0 +1,29 @@
+.hero {
+  background-size: cover;
+  background-position: center;
+  padding: 140px 20px;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 50px 20px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  background: #ff4e8b;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #e63c76;
+}

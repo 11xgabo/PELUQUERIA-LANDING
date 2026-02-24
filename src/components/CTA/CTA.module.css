@@ -1,0 +1,22 @@
+.cta {
+  padding: 100px 20px;
+  text-align: center;
+  background: #ff4e8b;
+  color: white;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  border-radius: 30px;
+  background: white;
+  color: #ff4e8b;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #f1f1f1;
+}
